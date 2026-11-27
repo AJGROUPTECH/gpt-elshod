@@ -5,25 +5,25 @@ export const siteConfig = {
     "Tantanalar, choyxona va faol hordiq uchun ELSHODBEK GROUP maskanlari.",
   locale: "uz_UZ",
   configurationNotice:
-    "Aloqa ma’lumotlari tasdiqlangach shu sahifada yangilanadi.",
+    "Murojaatlaringiz ish vaqtida ko‘rib chiqiladi.",
   contact: {
     phone: {
       label: "Telefon",
-      value: "Telefon raqami sozlanmoqda",
-      href: null,
+      value: "+998 95 149 44 66",
+      href: "tel:+998951494466",
     },
     telegram: {
       label: "Telegram",
-      value: "Telegram manzili sozlanmoqda",
-      href: null,
+      value: "@ajdeveloper",
+      href: "https://t.me/ajdeveloper",
     },
     address: {
       label: "Manzil",
-      value: "Aniq manzil sozlanmoqda",
+      value: "Jizzax viloyati, Zarbdor tumani markazi",
     },
     hours: {
       label: "Ish vaqti",
-      value: "Ish vaqti tasdiqlanishi kutilmoqda",
+      value: "Har kuni, 09:00 — 19:00",
     },
   },
 } as const;

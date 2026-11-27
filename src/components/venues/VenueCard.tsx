@@ -16,9 +16,11 @@ export function VenueCard({ venue }: { venue: Venue }) {
           className="object-cover transition duration-700 group-hover:scale-105"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-forest/70 via-transparent to-transparent" />
-        <p className="absolute bottom-4 left-4 text-[10px] font-bold tracking-[0.17em] text-white/80 uppercase">
-          Konseptual tasvir
-        </p>
+        {venue.isConceptual && (
+          <p className="absolute bottom-4 left-4 text-[10px] font-bold tracking-[0.17em] text-white/80 uppercase">
+            Konseptual tasvir
+          </p>
+        )}
       </div>
       <div className="p-6">
         <p className="text-xs font-bold tracking-[0.16em] text-forest/55 uppercase">{venue.category}</p>

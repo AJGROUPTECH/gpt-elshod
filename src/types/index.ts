@@ -19,6 +19,7 @@ export type Venue = {
   features: string[];
   image: string;
   imageAlt: string;
+  isConceptual?: boolean;
   capacity?: number;
   price?: number;
   priceLabel?: string;

@@ -20,8 +20,8 @@ export function HomeHero() {
   return (
     <section className="relative isolate min-h-[42rem] overflow-hidden bg-forest px-5 py-14 text-white sm:px-8 lg:min-h-[46rem] lg:px-12 lg:py-20">
       <Image
-        src="/images/venues/conceptual-celebration-hall.png"
-        alt="Tantanalar muhiti uchun konseptual interyer tasviri"
+        src="/images/venues/elshodbek-restaurant.jpg"
+        alt="ELSHODBEK RESTORANI tantanalar zalining interyeri"
         fill
         priority
         sizes="100vw"
@@ -49,7 +49,7 @@ export function HomeHero() {
           </div>
         </div>
         <div className="flex items-end justify-between border-t border-cream/25 pt-5">
-          <p className="max-w-xs text-xs leading-5 text-cream/60">Vizual faqat brend kayfiyatini ifodalovchi konseptual tasvirdir.</p>
+          <p className="max-w-xs text-xs leading-5 text-cream/60">ELSHODBEK RESTORANI — tantanali lahzalar uchun keng makon.</p>
           <span className="hidden font-serif text-2xl tracking-[0.12em] text-gold sm:block">EG</span>
         </div>
       </div>
@@ -97,9 +97,31 @@ export function VenuesSection() {
 }
 
 const galleryItems = [
-  { src: "/images/venues/conceptual-celebration-hall.png", alt: "Tantanalar saroyi uchun konseptual tasvir", label: "Tantanalar muhiti", className: "md:col-span-2 md:row-span-2" },
-  { src: "/images/venues/conceptual-teahouse.png", alt: "Choyxona uchun konseptual tasvir", label: "Sokin suhbatlar", className: "" },
-  { src: "/images/venues/conceptual-football-field.png", alt: "Futbol maydoni uchun konseptual tasvir", label: "Faol hordiq", className: "" },
+  {
+    src: "/images/venues/elshodbek-restaurant.jpg",
+    alt: "ELSHODBEK RESTORANI tantanalar zalining interyeri",
+    label: "Tantanalar muhiti",
+    className: "md:col-span-2 md:row-span-2",
+  },
+  {
+    src: "/images/venues/elshodbek-choyxona.jpg",
+    alt: "ELSHODBEK CHOYXONASI interyeri",
+    label: "Choyxona kayfiyati",
+    className: "",
+  },
+  {
+    src: "/images/venues/billiard-room.jpg",
+    alt: "BILLIARD xonasi interyeri",
+    label: "Billiard",
+    className: "",
+  },
+  {
+    src: "/images/venues/conceptual-teahouse.png",
+    alt: "SHAMSHODBEK choyxonasi uchun konseptual interyer tasviri",
+    label: "SHAMSHODBEK",
+    className: "md:col-span-2",
+    isConceptual: true,
+  },
 ];
 
 export function GalleryPreview() {
@@ -107,7 +129,7 @@ export function GalleryPreview() {
     <section className="bg-forest px-5 py-20 text-white sm:px-8 lg:px-12 lg:py-28">
       <div className="mx-auto max-w-7xl">
         <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
-          <SectionHeading eyebrow="Galereya" title="Har bir makonning kayfiyati." description="Bu suratlar haqiqiy venue fotosi emas, ELSHODBEK GROUP estetikasi uchun yaratilgan konseptual vizuallardir." inverse />
+          <SectionHeading eyebrow="Galereya" title="Har bir makonning kayfiyati." description="Maskanlar muhiti va ELSHODBEK GROUP estetikasi aks etgan tanlangan suratlar." inverse />
           <Link href="/galereya" className="inline-flex shrink-0 items-center gap-2 text-sm font-bold text-gold transition-colors hover:text-white">
             Galereyani ochish <ArrowUpRight size={17} aria-hidden="true" />
           </Link>
@@ -118,7 +140,9 @@ export function GalleryPreview() {
               <Image src={item.src} alt={item.alt} fill className="object-cover transition duration-700 group-hover:scale-105" sizes="(min-width: 768px) 50vw, 100vw" />
               <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/85 to-transparent px-5 pb-4 pt-10">
                 <p className="font-serif text-2xl">{item.label}</p>
-                <p className="mt-1 text-[10px] font-bold tracking-[0.16em] text-cream/70 uppercase">Konseptual tasvir</p>
+                {item.isConceptual && (
+                  <p className="mt-1 text-[10px] font-bold tracking-[0.16em] text-cream/70 uppercase">Konseptual tasvir</p>
+                )}
               </figcaption>
             </figure>
           ))}
@@ -176,7 +200,7 @@ export function ContactAndLocationSection() {
             <p><strong className="block text-forest">{siteConfig.contact.address.label}</strong>{siteConfig.contact.address.value}</p>
             <p><strong className="block text-forest">{siteConfig.contact.hours.label}</strong>{siteConfig.contact.hours.value}</p>
           </div>
-          <p className="mt-7 border-t border-forest/10 pt-5 text-xs leading-5 text-forest/50">Tasdiqlangan lokatsiya va ish vaqti markaziy konfiguratsiyaga kiritilgach avtomatik yangilanadi.</p>
+          <p className="mt-7 border-t border-forest/10 pt-5 text-xs leading-5 text-forest/50">Murojaatlar ish vaqtida qabul qilinadi.</p>
         </div>
       </div>
     </section>

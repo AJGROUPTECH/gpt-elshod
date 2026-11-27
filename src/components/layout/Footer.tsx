@@ -47,8 +47,8 @@ export function Footer() {
         <div>
           <p className="text-xs font-bold tracking-[0.18em] text-gold uppercase">Aloqa</p>
           <div className="mt-5 space-y-4 text-sm text-cream/70">
-            <p>{siteConfig.contact.phone.value}</p>
-            <p>{siteConfig.contact.telegram.value}</p>
+            <a href={siteConfig.contact.phone.href} className="block transition-colors hover:text-gold">{siteConfig.contact.phone.value}</a>
+            <a href={siteConfig.contact.telegram.href} target="_blank" rel="noreferrer" className="block transition-colors hover:text-gold">{siteConfig.contact.telegram.value}</a>
             <p>{siteConfig.contact.address.value}</p>
           </div>
           <Link
@@ -61,7 +61,7 @@ export function Footer() {
       </div>
       <div className="mx-auto mt-14 flex max-w-7xl flex-col gap-3 border-t border-cream/10 pt-6 text-xs text-cream/45 sm:flex-row sm:items-center sm:justify-between">
         <p>© {new Date().getFullYear()} ELSHODBEK GROUP.</p>
-        <p>Haqiqiy manzil va ish vaqti sozlangach yangilanadi.</p>
+        <p>Developer 🤍 <span className="font-semibold text-gold">AJGROUP</span></p>
       </div>
     </footer>
   );

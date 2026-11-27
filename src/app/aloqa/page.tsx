@@ -11,8 +11,8 @@ export const metadata: Metadata = {
 };
 
 const contactItems = [
-  { icon: Phone, label: siteConfig.contact.phone.label, value: siteConfig.contact.phone.value },
-  { icon: MessageCircle, label: siteConfig.contact.telegram.label, value: siteConfig.contact.telegram.value },
+  { icon: Phone, label: siteConfig.contact.phone.label, value: siteConfig.contact.phone.value, href: siteConfig.contact.phone.href },
+  { icon: MessageCircle, label: siteConfig.contact.telegram.label, value: siteConfig.contact.telegram.value, href: siteConfig.contact.telegram.href, external: true },
   { icon: MapPin, label: siteConfig.contact.address.label, value: siteConfig.contact.address.value },
   { icon: Clock3, label: siteConfig.contact.hours.label, value: siteConfig.contact.hours.value },
 ];
@@ -35,7 +35,21 @@ export default function ContactPage() {
                 return (
                   <div key={item.label} className="flex gap-4 rounded-sm bg-white p-4">
                     <span className="rounded-full bg-cream p-2.5 text-forest"><Icon size={18} aria-hidden="true" /></span>
-                    <div><p className="text-xs font-bold tracking-[0.14em] text-forest/50 uppercase">{item.label}</p><p className="mt-1 text-sm leading-5 text-forest/80">{item.value}</p></div>
+                    <div>
+                      <p className="text-xs font-bold tracking-[0.14em] text-forest/50 uppercase">{item.label}</p>
+                      {item.href ? (
+                        <a
+                          href={item.href}
+                          target={item.external ? "_blank" : undefined}
+                          rel={item.external ? "noreferrer" : undefined}
+                          className="mt-1 block text-sm leading-5 text-forest/80 transition-colors hover:text-gold"
+                        >
+                          {item.value}
+                        </a>
+                      ) : (
+                        <p className="mt-1 text-sm leading-5 text-forest/80">{item.value}</p>
+                      )}
+                    </div>
                   </div>
                 );
               })}

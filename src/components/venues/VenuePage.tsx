@@ -29,7 +29,9 @@ export function VenuePage({ venue }: { venue: Venue }) {
               {venue.priceLabel && <span className="rounded-full bg-gold px-4 py-2 text-sm font-bold text-forest">{venue.priceLabel}</span>}
             </div>
           </div>
-          <p className="text-xs font-bold tracking-[0.16em] text-cream/60 uppercase">Konseptual tasvir</p>
+          {venue.isConceptual && (
+            <p className="text-xs font-bold tracking-[0.16em] text-cream/60 uppercase">Konseptual tasvir</p>
+          )}
         </div>
       </section>
 
@@ -58,11 +60,23 @@ export function VenuePage({ venue }: { venue: Venue }) {
 
       <section className="bg-cream px-5 py-20 sm:px-8 lg:px-12">
         <div className="mx-auto max-w-7xl">
-          <SectionHeading eyebrow="Galereya" title="Muhitdan lavhalar." description="Ko‘rsatilgan suratlar brend kayfiyatini ifodalovchi konseptual vizuallardir." />
+          <SectionHeading
+            eyebrow="Galereya"
+            title="Muhitdan lavhalar."
+            description={
+              venue.isConceptual
+                ? "Ko‘rsatilgan vizual brend kayfiyatini ifodalovchi konseptual tasvirdir."
+                : "Maskanning tanlangan interyer lavhasi."
+            }
+          />
           <div className="relative mt-10 aspect-[16/8] overflow-hidden rounded-sm bg-forest">
             <Image src={venue.image} alt={venue.imageAlt} fill className="object-cover" sizes="100vw" />
             <div className="absolute inset-0 bg-forest/15" />
-            <span className="absolute bottom-4 left-4 rounded-full bg-forest/75 px-3 py-1.5 text-xs font-bold text-cream">Konseptual tasvir</span>
+            {venue.isConceptual && (
+              <span className="absolute bottom-4 left-4 rounded-full bg-forest/75 px-3 py-1.5 text-xs font-bold text-cream">
+                Konseptual tasvir
+              </span>
+            )}
           </div>
         </div>
       </section>

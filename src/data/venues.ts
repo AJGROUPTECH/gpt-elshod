@@ -13,8 +13,8 @@ export const venues: Venue[] = [
       "ELSHODBEK RESTORANI tantanali kunlarni bir makonda jamlash uchun mo‘ljallangan. Tadbir rejangiz bo‘yicha so‘rov yuboring — jamoa siz bilan tafsilotlarni aniqlashtiradi.",
     features: ["450 kishigacha sig‘im", "Tantanaviy tadbirlar uchun makon", "So‘rov asosida individual kelishuv"],
     capacity: 450,
-    image: "/images/venues/conceptual-celebration-hall.png",
-    imageAlt: "Tantanalar saroyi uchun konseptual interyer tasviri",
+    image: "/images/venues/elshodbek-restaurant.jpg",
+    imageAlt: "ELSHODBEK RESTORANI tantanalar zalining interyeri",
   },
   {
     id: "choyxona",
@@ -27,8 +27,8 @@ export const venues: Venue[] = [
     longDescription:
       "ELSHODBEK CHOYXONASI sokin suhbatlar va birga hordiq chiqarish uchun mo‘ljallangan. Stol yoki tadbir bo‘yicha so‘rov qoldiring.",
     features: ["Yerto‘la qavatida joylashgan", "Shinam choyxona muhiti", "Stol bo‘yicha so‘rov qabul qilinadi"],
-    image: "/images/venues/conceptual-teahouse.png",
-    imageAlt: "Choyxona uchun konseptual interyer tasviri",
+    image: "/images/venues/elshodbek-choyxona.jpg",
+    imageAlt: "ELSHODBEK CHOYXONASI interyeri",
   },
   {
     id: "shamshodbek",
@@ -43,6 +43,7 @@ export const venues: Venue[] = [
     features: ["Alohida joylashgan choyxona", "Taomlar bo‘yicha ma’lumot", "Stol uchun so‘rov qabul qilinadi"],
     image: "/images/venues/conceptual-teahouse.png",
     imageAlt: "Choyxona uchun konseptual interyer tasviri",
+    isConceptual: true,
   },
   {
     id: "futbol",
@@ -59,6 +60,7 @@ export const venues: Venue[] = [
     priceLabel: "70 000 so‘m / soat",
     image: "/images/venues/conceptual-football-field.png",
     imageAlt: "Sun’iy qoplamali futbol maydoni uchun konseptual tasvir",
+    isConceptual: true,
   },
   {
     id: "billiard",
@@ -73,8 +75,8 @@ export const venues: Venue[] = [
     features: ["Billiard xonasi", "Soatbay bron so‘rovi", "Administrator tasdig‘i bilan"],
     price: 60000,
     priceLabel: "60 000 so‘m / soat",
-    image: "/images/venues/conceptual-teahouse.png",
-    imageAlt: "Billiard xonasi uchun konseptual atmosfera tasviri",
+    image: "/images/venues/billiard-room.jpg",
+    imageAlt: "BILLIARD xonasi interyeri",
   },
 ];
 
